@@ -1,0 +1,31 @@
+IT COMPANY POLICIES
+
+VPN Access Policy:
+VPN passwords must be changed every 30 days for security purposes. All employees must use two-factor authentication when connecting to the company VPN. VPN access is available 24/7 but requires manager approval for first-time setup.
+
+Hardware Allocation Policy:
+MacBooks are provided to Senior Developers, Tech Leads, and above. Junior Developers receive Windows laptops with standard configuration. All hardware requests must be submitted through the IT portal with manager approval.
+
+Password Policy:
+All passwords must be at least 12 characters long and include uppercase, lowercase, numbers, and special characters. Passwords expire every 90 days. Password reuse is not allowed for the last 5 passwords.
+
+Remote Work Policy:
+Employees working remotely must use company-approved VPN at all times. Work hours are flexible but core hours from 10 AM to 4 PM must be maintained. Remote workers must be available on Slack during core hours.
+
+Software Installation Policy:
+Only IT-approved software can be installed on company devices. Employees must submit a software request ticket for new applications. Installation of unauthorized software may result in disciplinary action.
+
+Data Backup Policy:
+All work files must be backed up to company OneDrive or Google Drive daily. Local-only storage is not permitted for critical work files. IT performs weekly backups of all company servers.
+
+Incident Reporting Policy:
+Security incidents must be reported to IT within 1 hour of discovery. This includes suspected phishing emails, lost devices, or unauthorized access attempts. Failure to report may result in security review.
+
+Email Policy:
+Company email should be used for work purposes only. Maximum attachment size is 25MB. Emails are retained for 7 years for compliance purposes. Personal email forwarding is not allowed.
+
+Device Return Policy:
+All company devices must be returned within 3 business days of separation. Failure to return devices may result in charges to final paycheck. Devices will be wiped and reassigned after return.
+
+Support Hours:
+IT Support is available Monday-Friday 9 AM to 6 PM. Emergency support is available 24/7 for critical issues only. Average response time for tickets is 4 hours during business hours.
